@@ -1,0 +1,2 @@
+# spmbsmptqdemo
+demo spmb smptqpd
